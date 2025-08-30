@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="normalize.css">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Farro:wght@300&family=Francois+One&family=PT+Sans:ital,wght@0,400;0,700;1,400&family=Staatliches&family=Tourney:wght@600&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="style.css">
+	<title>Konstrukt</title>
+</head>
+<body>
+	<header>
+		<div class="container">
+			<aside>
+				<nav>
+					<div class="language">ENG</div>
+					<div class="menu__items">
+						<a href="#" class="menu__item">Documentation   </a>
+						<div class="menu__item">/</div>
+						<a href="#" class="menu__item">Who's using</a>
+					</div>
+				</nav>
+			</aside>
+			<div class="content">
+				<div class="logo"><img src="img/company-logo-black.svg" alt="Logo"></div>
+			</div>
+		</div>
+	</header>
+	<main>
+		<div class="container">
+			<aside>
+				<div class="aside__menu">
+					<div class="aside__menu-item">
+						<a href="#" class="aside__menu-link">Introduction</a>
+						<div class="aside__menu-divider"></div>
+					</div>
+					<div class="aside__menu-item">
+						<a href="#core components" class="aside__menu-link">core components</a>
+						<div class="aside__menu-divider"></div>
+					</div>
+					<div class="aside__menu-item">
+						<a href="#react fundamentals" class="aside__menu-link">react fundamentals</a>
+						<div class="aside__menu-divider"></div>
+					</div>
+					<div class="aside__menu-item">
+						<a href="#handling text input" class="aside__menu-link">handling text input</a>
+						<div class="aside__menu-divider"></div>
+					</div>
+				</div>
+			</aside>
+			<div class="content">
+				<article class="article_item chapter-1">
+					<div class="article__divider"></div>
+					<h2 class="article__title">Introduction<span class="article__title-chapter">Chapter 1</span></h2>
+					<p class="article__text">Welcome to the very start of your React Native journey! If you're looking for environment setup instructions, they've moved to <u>their own section</u>. Continue reading for an introduction to the documentation, Native Components, React, and more!</p>
+				</article>
+				<article id="core components" class="article_item chapter-2">
+					<div class="article__divider"></div>
+					<h2 class="article__title">core components <span class="article__title-chapter">Chapter 2</span></h2>
+					<p class="article__text">React Native is an open source framework for building Android and iOS applications using React and the app platform’s native capabiles. With React Native, you use JavaScript to access your platform’s APIs as well as to describe the appearance and behavior of your UI using React components: <i>bundles of reusable, nestable code</i>. You can learn more about React in the next section. But first, let’s cover how components work in React Native.</p>
+				</article>
+				<article id="react fundamentals" class="article_item chapter-3">
+					<div class="article__divider"></div>
+					<h2 class="article__title">react fundamentals <span class="article__title-chapter">Chapter 3</span></h2>
+					<p class="article__text">React Native runs on <u>React</u>, a popular open source library for building user interfaces with JavaScript. To make the most of React Native, it helps to understand React itself. This section can get you started or can serve as a refresher course.</p>
+					<p class="article__text">We’re going to cover the core concepts behind React:</p>
+					<p class="article__text"><strong>+ components.</strong> The rest of this introduction to React uses cats in its examples: friendly, approachable creatures that need names and a cafe to work in.</p>
+					<p class="article__text"><strong>+ JSX.</strong> React and React Native use JSX, a syntax that lets you write elements inside JavaScript like so: <br> <mark>&lt;Text&gt;Hello, I am your cat!&lt;/Text&gt;</mark></p>
+					<p class="article__text">The React docs have a <u>comprehensive guide to JSX</u> you can refer to learn even more. Because JSX is JavaScript, you can use variables inside it. Here you are declaring a name for the cat, <mark>name</mark>, and embedding it with curly braces inside <mark>&lt;Text&gt;</mark><Text></Text></p>
+					<p class="article__text"><strong>+ props.</strong> Props is short for <q>properties</q>.</p>
+					<p class="article__text"><strong>+ state.</strong> While you can think of props as arguments you use to configure how components render, state is like a component’s personal data storage. State is useful for handling data that changes over time or that comes from user interaction. State gives your components memory!</p>
+				</article>
+				<article id="handling text input" class="article_item chapter-4">
+					<div class="article__divider"></div>
+					<h2 class="article__title">handling text input <span class="article__title-chapter">Chapter 4</span></h2>
+					<p class="article__text">extInput is a Core Component that allows the user to enter text. It has an <i>onChangeText</i> prop that takes a function to be called every time the text changed, and an onSubmitEditing prop that takes a function to be called when the text is submitted.</p>
+					<p class="article__text">For example, let's say that as the user types, you're translating their words into a different language. In this new language, every single word is written the same way: 🍕. So the sentence "Hello there Bob" would be translated as "🍕 🍕".</p>
+				</article>
+			</div>
+		</div>
+	</main>
+</body>
+</html>
